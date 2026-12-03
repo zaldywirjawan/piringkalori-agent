@@ -176,17 +176,17 @@
   "images": [
     {
       "id": "hero",
-      "aspect": "4:5",
+      "aspect": "16:9",
       "prompt": "Top-down flat lay of a festive plate: one roasted chicken thigh with golden crisp skin, roasted carrots, potatoes and green beans arranged beside it, and a small separate dish of thin pale brown sauce, on a matte ceramic plate with a sprig of rosemary"
     },
     {
       "id": "bahan",
-      "aspect": "4:5",
+      "aspect": "16:9",
       "prompt": "Top-down flat lay of raw ingredients arranged neatly: bone-in skin-on chicken thighs, whole carrots, small potatoes, green beans, a small bowl of plain yoghurt, garlic cloves, fresh rosemary sprigs, a lemon, and a small jar of mustard"
     },
     {
       "id": "proses",
-      "aspect": "4:5",
+      "aspect": "16:9",
       "prompt": "45-degree view inside a home oven: chicken thighs browning on an upper wire rack, a tray of roasting root vegetables on the shelf directly below catching the drippings, warm light"
     }
   ],

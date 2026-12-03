@@ -166,17 +166,17 @@
   "images": [
     {
       "id": "hero",
-      "aspect": "4:5",
+      "aspect": "16:9",
       "prompt": "Top-down flat lay of small glossy Indonesian nastar pineapple tart cookies arranged on a small matte ceramic plate, a few cookies with one broken open showing the pineapple jam centre, a cinnamon stick and whole cloves beside the plate"
     },
     {
       "id": "bahan",
-      "aspect": "4:5",
+      "aspect": "16:9",
       "prompt": "Top-down flat lay of baking ingredients arranged neatly: a block of butter, a small bowl of thick Greek yoghurt, a mound of grated fresh pineapple, flour in a bowl, milk powder, two egg yolks in a small dish, a cinnamon stick and whole cloves"
     },
     {
       "id": "proses",
-      "aspect": "4:5",
+      "aspect": "16:9",
       "prompt": "45-degree close-up of hands-free kitchen scene: small balls of cookie dough being shaped on a tray, a digital kitchen scale holding one small dough ball, a bowl of dark pineapple jam beside it"
     }
   ],

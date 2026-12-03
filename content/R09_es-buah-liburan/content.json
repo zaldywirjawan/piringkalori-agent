@@ -165,12 +165,12 @@
   "images": [
     {
       "id": "hero",
-      "aspect": "4:5",
+      "aspect": "16:9",
       "prompt": "Top-down view of a tall clear glass filled with Indonesian mixed fruit ice drink: large chunks of melon, watermelon, papaya, pineapple, avocado and orange segments in a pale translucent liquid with ice cubes, condensation on the glass"
     },
     {
       "id": "bahan",
-      "aspect": "4:5",
+      "aspect": "16:9",
       "prompt": "Top-down flat lay of fresh ingredients arranged neatly: wedges of melon, watermelon, papaya, pineapple, a halved avocado, orange segments, a young green coconut opened with a straw, and a small can of evaporated milk"
     }
   ],
