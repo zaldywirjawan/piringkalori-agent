@@ -1,0 +1,183 @@
+{
+  "kode": "R09",
+  "slug": "es-buah-liburan",
+  "kategori": "resep",
+  "judul": "Es Buah Liburan — 120 kkal per Gelas",
+  "keyword_utama": "resep es buah rendah gula",
+  "keyword_pendukung": [
+    "kalori es buah",
+    "minuman liburan rendah kalori",
+    "es buah tanpa sirup"
+  ],
+  "status_uji_dapur": "BELUM DIUJI",
+  "disclosure_ai": true,
+  "carousel": [
+    {
+      "type": "cover",
+      "headline": "Es buah 120 kkal per gelas",
+      "subline": "Versi biasa ±300 kkal. Hampir semuanya dari dua hal yang bukan buah.",
+      "badge_kategori": "RESEP DIET",
+      "badge_kalori": "120 kkal",
+      "image": "img/hero.png"
+    },
+    {
+      "type": "compare",
+      "judul": "Per gelas: biasa vs versi ringan",
+      "kolom": [
+        "Biasa",
+        "Ringan"
+      ],
+      "rows": [
+        {
+          "label": "Kalori",
+          "biasa": "±300 kkal",
+          "diet": "±120 kkal"
+        },
+        {
+          "label": "Gula",
+          "biasa": "48 g",
+          "diet": "19 g"
+        },
+        {
+          "label": "Pemanis",
+          "biasa": "sirup + SKM",
+          "diet": "dari buahnya"
+        },
+        {
+          "label": "Cairan",
+          "biasa": "soda manis",
+          "diet": "air kelapa"
+        },
+        {
+          "label": "Buah",
+          "biasa": "±80 g",
+          "diet": "±200 g"
+        },
+        {
+          "label": "Serat",
+          "biasa": "1,5 g",
+          "diet": "4 g"
+        }
+      ],
+      "catatan": "Per gelas ±300 ml. **Perlu jujur:** buahnya tidak kukurangi — justru kutambah. Yang kubuang sirup, susu kental manis, dan soda. Angka estimasi (TKPI Kemenkes RI & USDA FoodData Central)."
+    },
+    {
+      "type": "photo_callout",
+      "judul": "Mana yang diganti, mana yang ditambah",
+      "image": "img/bahan.png",
+      "callouts": [
+        "**Sirup cocopandan 3 sdm** → dibuang, manisnya dari buah (bahan)",
+        "**Susu kental manis 2 sdm** → 50 ml susu evaporasi (bahan)",
+        "**Soda manis** → air kelapa murni (bahan)",
+        "**Buah ±80 g** → ±200 g, potongan lebih besar (ditambah)"
+      ]
+    },
+    {
+      "type": "steps",
+      "judul": "Cara buat",
+      "steps": [
+        "Potong 800 g buah campur: melon, semangka, pepaya, nanas, alpukat, dan jeruk. Potongan agak besar supaya tidak hancur.",
+        "Siapkan 600 ml air kelapa murni, dingin. Jangan ditambah gula dulu — cicipi dulu setelah tercampur buah.",
+        "Campur buah dan air kelapa di wadah besar, diamkan 20 menit di kulkas supaya rasa buahnya keluar.",
+        "Tuang 200 ml susu evaporasi, aduk sekali saja. Cicipi — kalau buahnya sudah manis, selesai.",
+        "Sajikan 300 ml per gelas dengan es batu secukupnya. Kalau kurang manis, 1 sdt madu per gelas, bukan per teko."
+      ]
+    },
+    {
+      "type": "macros",
+      "judul": "Rincian per gelas",
+      "porsi": "1 gelas = 300 ml (±200 g buah)",
+      "items": [
+        {
+          "label": "Karbohidrat",
+          "value": 25,
+          "unit": " g"
+        },
+        {
+          "label": "Gula",
+          "value": 19,
+          "unit": " g",
+          "highlight": true
+        },
+        {
+          "label": "Serat",
+          "value": 4,
+          "unit": " g"
+        },
+        {
+          "label": "Protein",
+          "value": 2.5,
+          "unit": " g"
+        },
+        {
+          "label": "Lemak",
+          "value": 2,
+          "unit": " g"
+        },
+        {
+          "label": "Kalium",
+          "value": 480,
+          "unit": " mg",
+          "pct": 60
+        }
+      ],
+      "catatan": "Kalori ±120 kkal per gelas. Gulanya hampir seluruhnya dari buah dan air kelapa. Angka nutrisi estimasi, bukan hasil uji laboratorium."
+    },
+    {
+      "type": "cta",
+      "headline": "Es buah di rumahmu pakai sirup atau tidak?",
+      "subtext": "Komen di bawah — aku baca satu-satu.",
+      "pill": "Simpan buat dibaca sebelum belanja buah",
+      "footer": "Konten edukatif, bukan pengganti saran medis. Resep ini belum diuji dapur — yang ditulis di sini target rasa, bukan klaim."
+    }
+  ],
+  "story": [
+    {
+      "type": "teaser",
+      "style": "sage",
+      "eyebrow": "Besok pagi di feed",
+      "headline": "Es buah 120 kkal — buahnya malah kutambah",
+      "subline": "Yang kubuang justru yang bukan buah. Besok kubuka hitungannya.",
+      "sticker_hint": "STICKER MANUAL: poll 2 opsi — \"Pakai sirup\" / \"Tanpa sirup\"",
+      "cta": "besok ya"
+    },
+    {
+      "type": "process",
+      "style": "krem",
+      "eyebrow": "Sedang didinginkan",
+      "headline": "Didiamkan 20 menit dulu",
+      "subline": "Supaya manis buahnya keluar sendiri — baru dicicipi, baru diputuskan perlu madu atau tidak.",
+      "sticker_hint": "STICKER MANUAL: countdown sticker ke jam posting feed",
+      "cta": "tunggu ya"
+    }
+  ],
+  "caption": "Resep es buah rendah gula ini 120 kkal per gelas — versi biasa sekitar 300 kkal. Dan buahnya tidak kukurangi sama sekali. Justru kutambah dua kali lipat.\n\nKarena di es buah, buah hampir tidak pernah jadi masalahnya. Yang menumpuk adalah sirup cocopandan, susu kental manis, dan soda manis sebagai cairannya. Tiga hal itu saja bisa menyumbang lebih dari separuh kalorinya — dan tidak satu pun bikin kenyang.\n\nJadi: ketiganya kubuang, buahnya kunaikkan.\n\nPer gelas (±300 ml, ±200 g buah):\n• Kalori 120 kkal\n• Gula 19 g — hampir seluruhnya dari buah\n• Serat 4 g\n• Protein 2,5 g\n• Lemak 2 g\n• Kalium 480 mg\n\nPembanding: es buah manis biasa ±300 kkal dengan gula ±48 g per gelas.\n\nCara buatnya (±4 gelas):\n1. Potong 800 g buah campur: melon, semangka, pepaya, nanas, alpukat, jeruk. Potongan agak besar supaya tidak hancur.\n2. Siapkan 600 ml air kelapa murni yang sudah dingin. Jangan ditambah gula dulu.\n3. Campur buah dan air kelapa, diamkan 20 menit di kulkas supaya rasa buahnya keluar.\n4. Tuang 200 ml susu evaporasi, aduk sekali saja.\n5. Cicipi. Kalau buahnya sudah manis, selesai. Kalau belum, 1 sdt madu per gelas — bukan per teko.\n\nUrutan terakhir itu yang penting. Kebanyakan es buah jadi terlalu manis karena gulanya dimasukkan sebelum ada yang mencicipi.\n\nEs buah di rumahmu pakai sirup atau tidak? Komen di bawah.\n\nNutrisi estimasi per gelas (4 gelas, acuan TKPI Kemenkes & USDA). Belum diuji dapur. Alergen: susu (evaporasi).\n\n⚠️ Edukasi, bukan saran medis. Ada diabetes atau program diet khusus? Minuman buah tetap menyumbang gula — tanya dokter atau ahli gizi dulu.",
+  "hashtag_set": "A",
+  "hashtags": "#EsBuah #MinumanSegar #ResepEsBuah #RendahGula #ResepDietEnak #DietTanpaTersiksa #MinumanLiburan #BuahSegar #KalorinyaBerapa",
+  "alt_text": [
+    "Cover carousel resep es buah rendah gula dengan badge 120 kkal per gelas dan foto segelas es buah berisi potongan buah besar.",
+    "Tabel perbandingan es buah biasa versus versi ringan per gelas: kalori, gula, pemanis, cairan, jumlah buah, dan serat.",
+    "Foto flatlay bahan es buah berisi melon, semangka, pepaya, nanas, alpukat, jeruk, air kelapa, dan susu evaporasi, dengan label bahan yang diganti dan ditambah.",
+    "Slide lima langkah bernomor membuat es buah, dari memotong buah sampai mencicipi sebelum menambahkan madu.",
+    "Diagram batang rincian gizi per gelas: karbohidrat 25 gram, gula 19 gram, serat 4 gram, protein 2,5 gram, lemak 2 gram, dan kalium 480 miligram.",
+    "Slide penutup mengajak pembaca menyimpan resep dan berkomentar apakah es buah di rumah mereka pakai sirup."
+  ],
+  "images": [
+    {
+      "id": "hero",
+      "aspect": "4:5",
+      "prompt": "Top-down view of a tall clear glass filled with Indonesian mixed fruit ice drink: large chunks of melon, watermelon, papaya, pineapple, avocado and orange segments in a pale translucent liquid with ice cubes, condensation on the glass"
+    },
+    {
+      "id": "bahan",
+      "aspect": "4:5",
+      "prompt": "Top-down flat lay of fresh ingredients arranged neatly: wedges of melon, watermelon, papaya, pineapple, a halved avocado, orange segments, a young green coconut opened with a straw, and a small can of evaporated milk"
+    }
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-22",
+    "jam": "08:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

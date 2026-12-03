@@ -1,0 +1,36 @@
+{
+  "kode": "R08",
+  "slug": "nastar-ringan",
+  "judul": "Nastar Versi Ringan — 38 kkal per Butir",
+  "kategori": "resep",
+  "files": {
+    "carousel": [
+      "out/R08/carousel/01.png",
+      "out/R08/carousel/02.png",
+      "out/R08/carousel/03.png",
+      "out/R08/carousel/04.png",
+      "out/R08/carousel/05.png",
+      "out/R08/carousel/06.png",
+      "out/R08/carousel/07.png"
+    ],
+    "story": [
+      "out/R08/story/01.png",
+      "out/R08/story/02.png"
+    ]
+  },
+  "alt_text": [
+    "Cover carousel resep nastar rendah kalori dengan badge 38 kkal per butir dan foto nastar mengilap di piring keramik.",
+    "Tabel perbandingan nastar biasa versus versi ringan per butir: kalori, ukuran, lemak, gula, dan protein.",
+    "Foto flatlay bahan nastar berisi butter, yoghurt Greek, nanas serut, tepung, susu bubuk, kuning telur, kayu manis, dan cengkeh, dengan label bahan yang diganti.",
+    "Foto proses membulatkan adonan nastar disertai lima langkah bernomor, dari memasak selai nanas sampai mengolesi kuning telur.",
+    "Diagram batang rincian gizi per lima butir: karbohidrat 26 gram, lemak 10 gram, gula 7,5 gram, protein 5,5 gram, dan serat 1,2 gram.",
+    "Slide penjelasan jujur bahwa resep hanya separuh ceritanya, dan menaruh beberapa butir di piring kecil lebih berpengaruh daripada mengubah resep.",
+    "Slide penutup mengajak pembaca menyimpan resep dan berkomentar menyebutkan kue kering Natal favorit mereka."
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-15",
+    "jam": "08:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

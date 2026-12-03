@@ -1,0 +1,34 @@
+{
+  "kode": "M05",
+  "slug": "detoks-awal-tahun",
+  "judul": "Mitos: Harus Detoks Dulu Sebelum Mulai",
+  "kategori": "mitos",
+  "files": {
+    "carousel": [
+      "out/M05/carousel/01.png",
+      "out/M05/carousel/02.png",
+      "out/M05/carousel/03.png",
+      "out/M05/carousel/04.png",
+      "out/M05/carousel/05.png",
+      "out/M05/carousel/06.png"
+    ],
+    "story": [
+      "out/M05/story/01.png",
+      "out/M05/story/02.png"
+    ]
+  },
+  "alt_text": [
+    "Cover carousel mitos harus detoks dulu sebelum mulai diet, dengan badge mitos versus fakta.",
+    "Slide penjelasan bahwa tidak ada racun yang menumpuk menunggu dibilas karena hati dan ginjal bekerja 24 jam sehari.",
+    "Slide penjelasan bahwa penurunan dua sampai tiga kilogram dari detoks adalah air dan glikogen, bukan lemak.",
+    "Daftar bernomor tiga resolusi yang masih hidup di bulan Maret: menambah alih-alih mengurangi, memilih satu kebiasaan, dan mengukur per minggu.",
+    "Slide kutipan besar bahwa kamu tidak perlu bersih dulu untuk boleh mulai.",
+    "Slide penutup mengajak pembaca berkomentar menyebutkan satu resolusi makan yang betul-betul mau dijalani."
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-31",
+    "jam": "19:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

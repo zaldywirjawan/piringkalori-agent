@@ -1,0 +1,34 @@
+{
+  "kode": "T04",
+  "slug": "strategi-piring-kumpul",
+  "judul": "Strategi Piring di Acara Kumpul Keluarga",
+  "kategori": "tips",
+  "files": {
+    "carousel": [
+      "out/T04/carousel/01.png",
+      "out/T04/carousel/02.png",
+      "out/T04/carousel/03.png",
+      "out/T04/carousel/04.png",
+      "out/T04/carousel/05.png",
+      "out/T04/carousel/06.png"
+    ],
+    "story": [
+      "out/T04/story/01.png",
+      "out/T04/story/02.png"
+    ]
+  },
+  "alt_text": [
+    "Cover carousel tips strategi makan di acara kumpul keluarga dengan badge tips praktis.",
+    "Slide penjelasan bahwa yang biasanya salah bukan acaranya, tapi datang dalam keadaan kosong karena menabung jatah makan.",
+    "Daftar bernomor lima hal di meja saji: melihat semuanya dulu, mengambil protein dan sayur lebih dulu, memilih dua hidangan yang paling ditunggu, duduk alih-alih berdiri di dekat meja, dan memilih satu minuman manis.",
+    "Slide penjelasan bahwa kalau ternyata makan banyak, besoknya tidak perlu dibayar dengan melewatkan makan.",
+    "Slide kutipan besar bahwa tujuannya bukan pulang dengan piring kosong, tapi pulang tanpa merasa harus menebus apa pun.",
+    "Slide penutup mengajak pembaca menyimpan konten dan berkomentar nomor tips yang paling susah dijalani."
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-18",
+    "jam": "19:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

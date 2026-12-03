@@ -1,0 +1,189 @@
+{
+  "kode": "R08",
+  "slug": "nastar-ringan",
+  "kategori": "resep",
+  "judul": "Nastar Versi Ringan — 38 kkal per Butir",
+  "keyword_utama": "resep nastar rendah kalori",
+  "keyword_pendukung": [
+    "kalori nastar",
+    "kue kering rendah kalori",
+    "nastar diet natal"
+  ],
+  "status_uji_dapur": "BELUM DIUJI",
+  "disclosure_ai": true,
+  "carousel": [
+    {
+      "type": "cover",
+      "headline": "Nastar 38 kkal per butir",
+      "subline": "Versi biasa ±58 kkal. Tapi yang paling menentukan bukan resepnya.",
+      "badge_kategori": "RESEP DIET",
+      "badge_kalori": "38 kkal",
+      "image": "img/hero.png"
+    },
+    {
+      "type": "compare",
+      "judul": "Per butir: biasa vs versi ringan",
+      "kolom": [
+        "Biasa",
+        "Ringan"
+      ],
+      "rows": [
+        {
+          "label": "Kalori",
+          "biasa": "±58 kkal",
+          "diet": "±38 kkal"
+        },
+        {
+          "label": "Ukuran",
+          "biasa": "±13 g",
+          "diet": "±11 g"
+        },
+        {
+          "label": "Lemak",
+          "biasa": "3,5 g",
+          "diet": "2 g"
+        },
+        {
+          "label": "Gula",
+          "biasa": "3 g",
+          "diet": "1,5 g"
+        },
+        {
+          "label": "Protein",
+          "biasa": "0,7 g",
+          "diet": "1,1 g"
+        }
+      ],
+      "catatan": "**Perlu jujur:** selisihnya 20 kkal per butir. Lima butir jadi 190 kkal, bukan 290 kkal — lumayan, tapi bukan keajaiban. Angka estimasi (TKPI Kemenkes RI & USDA FoodData Central)."
+    },
+    {
+      "type": "photo_callout",
+      "judul": "Mana yang diganti, mana yang cuma dikecilkan",
+      "image": "img/bahan.png",
+      "callouts": [
+        "**Butter 200 g** → 120 g butter + 60 g yoghurt Greek (bahan)",
+        "**Selai nanas manis pabrikan** → nanas dimasak sendiri, gula ½ (bahan)",
+        "**Butir sebesar kelereng besar** → ±11 g, ditimbang (dikecilkan)",
+        "**Kuning telur untuk olesan** → kuning telur + sedikit susu (bahan)"
+      ]
+    },
+    {
+      "type": "steps",
+      "judul": "Cara buat",
+      "image": "img/proses.png",
+      "steps": [
+        "Selai: masak 500 g nanas serut dengan 40 g gula palem, kayu manis, dan cengkeh sampai benar-benar kering. Dinginkan, bulatkan 4 g.",
+        "Kocok 120 g butter dengan 50 g gula halus sampai pucat, masuk 60 g yoghurt Greek dan 2 kuning telur.",
+        "Masukkan 320 g tepung + 30 g susu bubuk + sejumput garam. Aduk sampai menyatu saja, jangan diuleni.",
+        "Timbang 11 g adonan, isi selai, bulatkan. Dinginkan 20 menit supaya tidak melebar.",
+        "Panggang 150°C 20 menit, keluarkan, olesi kuning telur + susu, panggang lagi 8-10 menit sampai mengilap."
+      ]
+    },
+    {
+      "type": "macros",
+      "judul": "Rincian per sajian",
+      "porsi": "1 sajian = 5 butir (±55 g)",
+      "items": [
+        {
+          "label": "Karbohidrat",
+          "value": 26,
+          "unit": " g"
+        },
+        {
+          "label": "Lemak",
+          "value": 10,
+          "unit": " g"
+        },
+        {
+          "label": "Gula",
+          "value": 7.5,
+          "unit": " g",
+          "highlight": true
+        },
+        {
+          "label": "Protein",
+          "value": 5.5,
+          "unit": " g"
+        },
+        {
+          "label": "Serat",
+          "value": 1.2,
+          "unit": " g"
+        }
+      ],
+      "catatan": "Kalori ±190 kkal per 5 butir. Angka nutrisi estimasi, bukan hasil uji laboratorium."
+    },
+    {
+      "type": "text",
+      "eyebrow": "Bagian yang jarang ditulis",
+      "judul": "Resepnya cuma separuh ceritanya",
+      "body": [
+        "Nastar tetap kue kering. Mengganti separuh butter dengan yoghurt memangkas 20 kkal per butir — nyata, tapi kecil dibanding selisih antara makan 5 butir dan makan 20 butir sambil mengobrol.",
+        "Jadi saranku bukan \"tahan diri\". Cukup: taruh beberapa butir di piring kecil, tutup kalengnya, lalu duduk. Itu saja sudah mengubah angkanya lebih besar daripada resep ini."
+      ]
+    },
+    {
+      "type": "cta",
+      "headline": "Kue kering Natal favoritmu apa?",
+      "subtext": "Komen di bawah — aku baca satu-satu.",
+      "pill": "Simpan buat dibaca sebelum mulai memanggang",
+      "footer": "Konten edukatif, bukan pengganti saran medis. Resep ini belum diuji dapur — yang ditulis di sini target rasa, bukan klaim."
+    }
+  ],
+  "story": [
+    {
+      "type": "teaser",
+      "style": "sage",
+      "eyebrow": "Besok pagi di feed",
+      "headline": "Nastar 38 kkal per butir",
+      "subline": "Dan satu kalimat jujur soal kenapa resepnya bukan bagian terpenting.",
+      "sticker_hint": "STICKER MANUAL: poll 2 opsi — \"Nastar\" / \"Kastengel\"",
+      "cta": "besok ya"
+    },
+    {
+      "type": "process",
+      "style": "krem",
+      "eyebrow": "Sedang dibulatkan",
+      "headline": "11 gram, ditimbang",
+      "subline": "Bukan supaya ribet. Supaya angka di slide berikutnya benar-benar berlaku.",
+      "image": "img/proses.png",
+      "sticker_hint": "STICKER MANUAL: countdown sticker ke jam posting feed",
+      "cta": "tunggu ya"
+    }
+  ],
+  "caption": "Resep nastar rendah kalori ini 38 kkal per butir — versi biasa sekitar 58 kkal. Tapi aku mau jujur dari awal: resepnya cuma separuh ceritanya.\n\nSelisihnya 20 kkal per butir. Lima butir jadi 190 kkal, bukan 290 kkal. Lumayan. Hanya saja selisih itu kecil dibanding selisih antara makan 5 butir dan makan 20 butir sambil mengobrol tanpa sadar — dan itu yang sebenarnya terjadi tiap Desember.\n\nJadi resep ini kutulis bukan supaya nastar jadi \"aman\", tapi supaya kalau kamu memang mau memanggang sendiri, angkanya sedikit lebih bersahabat.\n\nPer butir (±11 g):\n• Kalori 38 kkal\n• Lemak 2 g\n• Gula 1,5 g\n• Protein 1,1 g\n\nPer 5 butir: ±190 kkal, gula 7,5 g.\n\nYang kuubah:\n• Butter 200 g → 120 g butter + 60 g yoghurt Greek\n• Selai nanas pabrikan → nanas dimasak sendiri, gula dipotong setengah\n• Butirnya ditimbang 11 g, bukan dikira-kira\n\nCara buatnya (±60 butir):\n1. Selai: masak 500 g nanas serut dengan 40 g gula palem, kayu manis, cengkeh sampai benar-benar kering. Dinginkan, bulatkan 4 g.\n2. Kocok 120 g butter dengan 50 g gula halus sampai pucat. Masukkan 60 g yoghurt Greek dan 2 kuning telur.\n3. Masukkan 320 g tepung + 30 g susu bubuk + sejumput garam. Aduk sampai menyatu saja.\n4. Timbang 11 g adonan, isi selai, bulatkan. Dinginkan 20 menit.\n5. Panggang 150°C 20 menit, olesi kuning telur + susu, panggang lagi 8-10 menit.\n\nDan yang paling berpengaruh, tanpa perlu resep apa pun: taruh beberapa butir di piring kecil, tutup kalengnya, lalu duduk. Bukan menahan diri — cuma memindahkan kalengnya.\n\nKue kering Natal favoritmu apa? Komen di bawah.\n\nNutrisi estimasi (acuan TKPI Kemenkes & USDA). Belum diuji dapur. Alergen: gluten, susu, telur.\n\n⚠️ Edukasi, bukan saran medis.",
+  "hashtag_set": "A",
+  "hashtags": "#Nastar #KueKering #ResepNastar #KueKeringNatal #ResepDietEnak #DietTanpaTersiksa #BakingIndonesia #NastarHomemade #KalorinyaBerapa",
+  "alt_text": [
+    "Cover carousel resep nastar rendah kalori dengan badge 38 kkal per butir dan foto nastar mengilap di piring keramik.",
+    "Tabel perbandingan nastar biasa versus versi ringan per butir: kalori, ukuran, lemak, gula, dan protein.",
+    "Foto flatlay bahan nastar berisi butter, yoghurt Greek, nanas serut, tepung, susu bubuk, kuning telur, kayu manis, dan cengkeh, dengan label bahan yang diganti.",
+    "Foto proses membulatkan adonan nastar disertai lima langkah bernomor, dari memasak selai nanas sampai mengolesi kuning telur.",
+    "Diagram batang rincian gizi per lima butir: karbohidrat 26 gram, lemak 10 gram, gula 7,5 gram, protein 5,5 gram, dan serat 1,2 gram.",
+    "Slide penjelasan jujur bahwa resep hanya separuh ceritanya, dan menaruh beberapa butir di piring kecil lebih berpengaruh daripada mengubah resep.",
+    "Slide penutup mengajak pembaca menyimpan resep dan berkomentar menyebutkan kue kering Natal favorit mereka."
+  ],
+  "images": [
+    {
+      "id": "hero",
+      "aspect": "4:5",
+      "prompt": "Top-down flat lay of small glossy Indonesian nastar pineapple tart cookies arranged on a small matte ceramic plate, a few cookies with one broken open showing the pineapple jam centre, a cinnamon stick and whole cloves beside the plate"
+    },
+    {
+      "id": "bahan",
+      "aspect": "4:5",
+      "prompt": "Top-down flat lay of baking ingredients arranged neatly: a block of butter, a small bowl of thick Greek yoghurt, a mound of grated fresh pineapple, flour in a bowl, milk powder, two egg yolks in a small dish, a cinnamon stick and whole cloves"
+    },
+    {
+      "id": "proses",
+      "aspect": "4:5",
+      "prompt": "45-degree close-up of hands-free kitchen scene: small balls of cookie dough being shaped on a tray, a digital kitchen scale holding one small dough ball, a bowl of dark pineapple jam beside it"
+    }
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-15",
+    "jam": "08:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

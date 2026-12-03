@@ -1,0 +1,199 @@
+{
+  "kode": "R07",
+  "slug": "ayam-panggang-natal",
+  "kategori": "resep",
+  "judul": "Ayam Panggang Natal Versi Ringan — 320 kkal",
+  "keyword_utama": "resep ayam panggang natal rendah kalori",
+  "keyword_pendukung": [
+    "menu natal rendah kalori",
+    "ayam panggang diet",
+    "hidangan natal sehat"
+  ],
+  "status_uji_dapur": "BELUM DIUJI",
+  "disclosure_ai": true,
+  "carousel": [
+    {
+      "type": "cover",
+      "headline": "Ayam panggang Natal 320 kkal",
+      "subline": "Satu set meja Natal biasanya ±600 kkal. Yang berubah bukan ayamnya.",
+      "badge_kategori": "RESEP DIET",
+      "badge_kalori": "320 kkal",
+      "image": "img/hero.png"
+    },
+    {
+      "type": "compare",
+      "judul": "Meja Natal: biasa vs ringan",
+      "kolom": [
+        "Biasa",
+        "Ringan"
+      ],
+      "rows": [
+        {
+          "label": "Kalori",
+          "biasa": "±600 kkal",
+          "diet": "±320 kkal"
+        },
+        {
+          "label": "Pendamping",
+          "biasa": "mashed potato",
+          "diet": "akar panggang"
+        },
+        {
+          "label": "Saus",
+          "biasa": "gravy lemak",
+          "diet": "kaldu mustard"
+        },
+        {
+          "label": "Lemak",
+          "biasa": "38 g",
+          "diet": "11 g"
+        },
+        {
+          "label": "Protein",
+          "biasa": "34 g",
+          "diet": "38 g"
+        },
+        {
+          "label": "Garam",
+          "biasa": "±1.000 mg",
+          "diet": "±420 mg"
+        }
+      ],
+      "catatan": "Per porsi ±300 g. **Perlu jujur:** ayamnya hampir tidak diubah — selisih terbesar datang dari pendamping dan sausnya. Angka estimasi (TKPI Kemenkes RI & USDA)."
+    },
+    {
+      "type": "photo_callout",
+      "judul": "Mana yang diganti, mana yang cuma dikecilkan",
+      "image": "img/bahan.png",
+      "callouts": [
+        "**Mashed potato + krim + butter** → wortel, buncis, kentang panggang (bahan)",
+        "**Gravy dari lemak panggangan** → saus kaldu diasamkan + mustard (bahan)",
+        "**Ayam utuh dengan kulit** → paha atas, kulit tetap, porsi 120 g (dikecilkan)",
+        "**Butter untuk melumuri** → 1 sdt minyak + yoghurt plain (bahan)"
+      ]
+    },
+    {
+      "type": "steps",
+      "judul": "Cara masak",
+      "image": "img/proses.png",
+      "steps": [
+        "Lumuri 480 g paha atas ayam dengan yoghurt plain, bawang putih, rosemary, lada, dan sedikit garam. Diamkan 1 jam di kulkas.",
+        "Potong wortel, kentang, dan buncis seukuran sama, lumuri 1 sdt minyak zaitun.",
+        "Panggang 200°C 35-40 menit: ayam di rak atas, sayur di loyang bawah supaya kena tetesannya.",
+        "Saus: panaskan 200 ml kaldu rendah sodium, beri 1 sdt mustard dan perasan lemon, kentalkan sebentar.",
+        "Tata 120 g ayam + 180 g sayur panggang, saus disajikan terpisah — bukan disiram."
+      ]
+    },
+    {
+      "type": "macros",
+      "judul": "Rincian per porsi",
+      "porsi": "1 porsi = 300 g (120 g ayam + 180 g sayur panggang)",
+      "items": [
+        {
+          "label": "Protein",
+          "value": 38,
+          "unit": " g",
+          "highlight": true
+        },
+        {
+          "label": "Karbohidrat",
+          "value": 24,
+          "unit": " g"
+        },
+        {
+          "label": "Lemak",
+          "value": 11,
+          "unit": " g"
+        },
+        {
+          "label": "Serat",
+          "value": 6,
+          "unit": " g"
+        },
+        {
+          "label": "Gula",
+          "value": 7,
+          "unit": " g"
+        },
+        {
+          "label": "Garam",
+          "value": 420,
+          "unit": " mg",
+          "pct": 42
+        }
+      ],
+      "catatan": "Kalori ±320 kkal per porsi. Angka nutrisi estimasi, bukan hasil uji laboratorium."
+    },
+    {
+      "type": "cta",
+      "headline": "Di meja Natalmu, pendampingnya apa?",
+      "subtext": "Komen di bawah — aku baca satu-satu.",
+      "pill": "Simpan buat dibaca sebelum belanja",
+      "footer": "Konten edukatif, bukan pengganti saran medis. Resep ini belum diuji dapur — yang ditulis di sini target rasa, bukan klaim."
+    }
+  ],
+  "story": [
+    {
+      "type": "teaser",
+      "style": "sage",
+      "eyebrow": "Besok pagi di feed",
+      "headline": "Ayam panggang Natal 320 kkal — tanpa menyentuh ayamnya",
+      "subline": "Yang kupangkas justru pendampingnya. Besok kubuka hitungannya.",
+      "sticker_hint": "STICKER MANUAL: poll 2 opsi — \"Mashed potato\" / \"Sayur panggang\"",
+      "cta": "besok ya"
+    },
+    {
+      "type": "process",
+      "style": "krem",
+      "eyebrow": "Sedang di oven",
+      "headline": "Sayurnya ditaruh di loyang bawah",
+      "subline": "Biar kena tetesan panggangan ayam. Rasanya dapat, lemak tambahannya tidak.",
+      "image": "img/proses.png",
+      "sticker_hint": "STICKER MANUAL: countdown sticker ke jam posting feed",
+      "cta": "tunggu ya"
+    },
+    {
+      "type": "repost",
+      "style": "sage",
+      "eyebrow": "Sudah tayang",
+      "headline": "Hitungan lengkapnya sudah naik",
+      "subline": "6 slide: perbandingan, bahan, cara panggang, sampai rincian makro.",
+      "sticker_hint": "STICKER MANUAL: sticker \"Lihat postingan\" yang mengarah ke feed post",
+      "cta": "ketuk untuk lihat"
+    }
+  ],
+  "caption": "Resep ayam panggang Natal rendah kalori ini 320 kkal per porsi — dan ayamnya hampir tidak kuubah sama sekali.\n\nIni yang sering terbalik waktu bikin menu Natal lebih ringan: orang buru-buru mengupas kulit ayam, padahal kulit paha atas 120 g cuma menyumbang belasan gram lemak. Yang diam-diam menggandakan kalorinya adalah pendampingnya — mashed potato pakai krim dan butter, lalu gravy dari lemak panggangan.\n\nJadi di sini: ayamnya tetap paha atas berkulit, pendampingnya yang ganti.\n\nPer porsi (±300 g):\n• Kalori 320 kkal\n• Protein 38 g\n• Karbohidrat 24 g\n• Lemak 11 g\n• Serat 6 g\n• Garam (sodium) 420 mg\n\nPembanding: satu set meja Natal biasa ±600 kkal, lemak ±38 g, sodium ±1.000 mg.\n\nCara masaknya (4 porsi):\n1. Lumuri 480 g paha atas ayam dengan yoghurt plain, bawang putih, rosemary, lada, sedikit garam. Diamkan 1 jam di kulkas.\n2. Potong wortel, kentang, buncis seukuran sama, lumuri 1 sdt minyak zaitun.\n3. Panggang 200°C 35-40 menit. Ayam di rak atas, sayur di loyang bawah supaya kena tetesannya.\n4. Saus: panaskan 200 ml kaldu rendah sodium, beri 1 sdt mustard dan perasan lemon, kentalkan sebentar.\n5. Sajikan 120 g ayam + 180 g sayur panggang, sausnya terpisah.\n\nKalau Natalmu makan di rumah orang: ambil sayur panggangnya lebih dulu, baru ayam. Bukan karena ada makanan yang haram — cuma supaya piringnya terisi hal yang bikin kenyang lebih lama.\n\nDi meja Natalmu, pendampingnya apa? Komen di bawah.\n\nNutrisi estimasi per porsi (4 porsi, acuan TKPI Kemenkes & USDA). Belum diuji dapur. Alergen: susu (yoghurt), mustard.\n\n⚠️ Edukasi, bukan saran medis. Ada kondisi kesehatan, hamil/menyusui, atau program diet khusus? Tanya dokter atau ahli gizi dulu.",
+  "hashtag_set": "A",
+  "hashtags": "#MenuNatal #AyamPanggang #ResepNatal #MenuNatalSehat #ResepDietEnak #DietTanpaTersiksa #MasakanRumahan #NatalBersama #FitFamIndonesia",
+  "alt_text": [
+    "Cover carousel resep ayam panggang natal rendah kalori dengan badge 320 kkal dan foto satu piring ayam panggang berpendamping sayur akar.",
+    "Tabel perbandingan satu piring hidangan Natal biasa versus versi ringan: kalori, pendamping, saus, lemak, protein, dan garam per porsi.",
+    "Foto flatlay bahan mentah berisi paha atas ayam, wortel, kentang, buncis, yoghurt plain, bawang putih, dan rosemary, dengan label bahan yang diganti dan yang porsinya dikecilkan.",
+    "Foto proses memanggang disertai lima langkah bernomor, dari melumuri ayam dengan yoghurt sampai menyajikan saus secara terpisah.",
+    "Diagram batang rincian gizi per porsi: protein 38 gram, karbohidrat 24 gram, lemak 11 gram, serat 6 gram, gula 7 gram, dan garam 420 miligram.",
+    "Slide penutup mengajak pembaca menyimpan resep dan berkomentar menyebutkan pendamping di meja Natal mereka."
+  ],
+  "images": [
+    {
+      "id": "hero",
+      "aspect": "4:5",
+      "prompt": "Top-down flat lay of a festive plate: one roasted chicken thigh with golden crisp skin, roasted carrots, potatoes and green beans arranged beside it, and a small separate dish of thin pale brown sauce, on a matte ceramic plate with a sprig of rosemary"
+    },
+    {
+      "id": "bahan",
+      "aspect": "4:5",
+      "prompt": "Top-down flat lay of raw ingredients arranged neatly: bone-in skin-on chicken thighs, whole carrots, small potatoes, green beans, a small bowl of plain yoghurt, garlic cloves, fresh rosemary sprigs, a lemon, and a small jar of mustard"
+    },
+    {
+      "id": "proses",
+      "aspect": "4:5",
+      "prompt": "45-degree view inside a home oven: chicken thighs browning on an upper wire rack, a tray of roasting root vegetables on the shelf directly below catching the drippings, warm light"
+    }
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-08",
+    "jam": "08:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

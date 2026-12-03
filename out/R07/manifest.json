@@ -1,0 +1,35 @@
+{
+  "kode": "R07",
+  "slug": "ayam-panggang-natal",
+  "judul": "Ayam Panggang Natal Versi Ringan — 320 kkal",
+  "kategori": "resep",
+  "files": {
+    "carousel": [
+      "out/R07/carousel/01.png",
+      "out/R07/carousel/02.png",
+      "out/R07/carousel/03.png",
+      "out/R07/carousel/04.png",
+      "out/R07/carousel/05.png",
+      "out/R07/carousel/06.png"
+    ],
+    "story": [
+      "out/R07/story/01.png",
+      "out/R07/story/02.png",
+      "out/R07/story/03.png"
+    ]
+  },
+  "alt_text": [
+    "Cover carousel resep ayam panggang natal rendah kalori dengan badge 320 kkal dan foto satu piring ayam panggang berpendamping sayur akar.",
+    "Tabel perbandingan satu piring hidangan Natal biasa versus versi ringan: kalori, pendamping, saus, lemak, protein, dan garam per porsi.",
+    "Foto flatlay bahan mentah berisi paha atas ayam, wortel, kentang, buncis, yoghurt plain, bawang putih, dan rosemary, dengan label bahan yang diganti dan yang porsinya dikecilkan.",
+    "Foto proses memanggang disertai lima langkah bernomor, dari melumuri ayam dengan yoghurt sampai menyajikan saus secara terpisah.",
+    "Diagram batang rincian gizi per porsi: protein 38 gram, karbohidrat 24 gram, lemak 11 gram, serat 6 gram, gula 7 gram, dan garam 420 miligram.",
+    "Slide penutup mengajak pembaca menyimpan resep dan berkomentar menyebutkan pendamping di meja Natal mereka."
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-08",
+    "jam": "08:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

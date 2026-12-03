@@ -1,0 +1,36 @@
+{
+  "kode": "M04",
+  "slug": "makan-malam-larut",
+  "judul": "Mitos: Makan Setelah Jam 8 Malam Bikin Gemuk",
+  "kategori": "mitos",
+  "files": {
+    "carousel": [
+      "out/M04/carousel/01.png",
+      "out/M04/carousel/02.png",
+      "out/M04/carousel/03.png",
+      "out/M04/carousel/04.png",
+      "out/M04/carousel/05.png",
+      "out/M04/carousel/06.png",
+      "out/M04/carousel/07.png"
+    ],
+    "story": [
+      "out/M04/story/01.png",
+      "out/M04/story/02.png"
+    ]
+  },
+  "alt_text": [
+    "Cover carousel mitos makan setelah jam 8 malam bikin gemuk, dengan badge mitos versus fakta.",
+    "Slide penjelasan bahwa tubuh tidak punya saklar jam 8 dan yang menentukan berat badan adalah total asupan dibanding kebutuhan.",
+    "Slide penjelasan bahwa makan larut sering datang bersama kebiasaan lain yang justru berpengaruh.",
+    "Daftar bernomor tiga hal yang sebenarnya berpengaruh: seharian makan terlalu sedikit, makan tanpa memperhatikan, dan tidur jadi lebih sedikit.",
+    "Slide saran praktis untuk Desember yang padat acara: makan siang seperti biasa dan makan di meja, bukan di depan layar.",
+    "Slide kutipan besar bahwa yang bikin berat naik bukan jam makannya, tapi apa yang terjadi sepanjang hari sebelumnya.",
+    "Slide penutup mengajak pembaca menyimpan konten dan berkomentar dari siapa mereka mendengar aturan jam 8."
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-11",
+    "jam": "19:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

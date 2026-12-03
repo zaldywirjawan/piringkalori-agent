@@ -1,0 +1,34 @@
+{
+  "kode": "L03",
+  "slug": "natal-makan-banyak",
+  "judul": "Hari Ini Mungkin Kamu Makan Banyak",
+  "kategori": "relatable",
+  "files": {
+    "carousel": [
+      "out/L03/carousel/01.png",
+      "out/L03/carousel/02.png",
+      "out/L03/carousel/03.png",
+      "out/L03/carousel/04.png",
+      "out/L03/carousel/05.png",
+      "out/L03/carousel/06.png"
+    ],
+    "story": [
+      "out/L03/story/01.png",
+      "out/L03/story/02.png"
+    ]
+  },
+  "alt_text": [
+    "Cover carousel bertuliskan hari ini mungkin kamu makan banyak dan itu bukan kegagalan, dengan badge catatan jujur.",
+    "Slide penjelasan bahwa berat badan bergerak dari rata-rata berminggu-minggu dan satu hari tidak membatalkan sebelas bulan.",
+    "Slide penjelasan bahwa yang berisiko bukan makannya, tapi putaran rasa bersalah lalu melewatkan makan lalu kalap lagi.",
+    "Daftar bernomor tiga saran untuk besok pagi: makan sarapan seperti biasa, jangan menimbang, dan bergerak bukan sebagai denda.",
+    "Slide kutipan besar bahwa makanan di meja adalah bagian dari hari rayanya, bukan sesuatu yang perlu ditebus.",
+    "Slide penutup berisi ucapan Selamat Natal dan ajakan makan dengan tenang."
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-25",
+    "jam": "19:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

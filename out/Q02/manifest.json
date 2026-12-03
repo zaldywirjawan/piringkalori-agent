@@ -1,0 +1,34 @@
+{
+  "kode": "Q02",
+  "slug": "tanya-jawab-liburan",
+  "judul": "Tanya Jawab: Pertanyaan yang Paling Sering Masuk Bulan Ini",
+  "kategori": "qna",
+  "files": {
+    "carousel": [
+      "out/Q02/carousel/01.png",
+      "out/Q02/carousel/02.png",
+      "out/Q02/carousel/03.png",
+      "out/Q02/carousel/04.png",
+      "out/Q02/carousel/05.png",
+      "out/Q02/carousel/06.png"
+    ],
+    "story": [
+      "out/Q02/story/01.png",
+      "out/Q02/story/02.png"
+    ]
+  },
+  "alt_text": [
+    "Cover carousel tanya jawab empat pertanyaan yang paling sering masuk bulan ini soal timbangan setelah liburan.",
+    "Slide jawaban pertanyaan pertama tentang naik dua kilogram dalam seminggu yang hampir pasti bukan lemak melainkan air dan isi saluran cerna.",
+    "Slide jawaban pertanyaan kedua yang menjelaskan puasa sehari untuk menetralkan biasanya merugikan.",
+    "Slide jawaban pertanyaan ketiga yang menjelaskan olahraga sebaiknya bukan dipakai sebagai pembayaran kalori.",
+    "Slide jawaban pertanyaan keempat yang menyarankan mulai sekarang dari hal paling kecil alih-alih menunggu tanggal satu Januari.",
+    "Slide penutup mengajak pembaca berkomentar mengirim pertanyaan lain."
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-29",
+    "jam": "08:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

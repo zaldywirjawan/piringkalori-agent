@@ -1,0 +1,34 @@
+{
+  "kode": "R09",
+  "slug": "es-buah-liburan",
+  "judul": "Es Buah Liburan — 120 kkal per Gelas",
+  "kategori": "resep",
+  "files": {
+    "carousel": [
+      "out/R09/carousel/01.png",
+      "out/R09/carousel/02.png",
+      "out/R09/carousel/03.png",
+      "out/R09/carousel/04.png",
+      "out/R09/carousel/05.png",
+      "out/R09/carousel/06.png"
+    ],
+    "story": [
+      "out/R09/story/01.png",
+      "out/R09/story/02.png"
+    ]
+  },
+  "alt_text": [
+    "Cover carousel resep es buah rendah gula dengan badge 120 kkal per gelas dan foto segelas es buah berisi potongan buah besar.",
+    "Tabel perbandingan es buah biasa versus versi ringan per gelas: kalori, gula, pemanis, cairan, jumlah buah, dan serat.",
+    "Foto flatlay bahan es buah berisi melon, semangka, pepaya, nanas, alpukat, jeruk, air kelapa, dan susu evaporasi, dengan label bahan yang diganti dan ditambah.",
+    "Slide lima langkah bernomor membuat es buah, dari memotong buah sampai mencicipi sebelum menambahkan madu.",
+    "Diagram batang rincian gizi per gelas: karbohidrat 25 gram, gula 19 gram, serat 4 gram, protein 2,5 gram, lemak 2 gram, dan kalium 480 miligram.",
+    "Slide penutup mengajak pembaca menyimpan resep dan berkomentar apakah es buah di rumah mereka pakai sirup."
+  ],
+  "jadwal": {
+    "tanggal": "2026-12-22",
+    "jam": "08:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

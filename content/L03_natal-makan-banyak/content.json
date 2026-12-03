@@ -1,0 +1,107 @@
+{
+  "kode": "L03",
+  "slug": "natal-makan-banyak",
+  "kategori": "relatable",
+  "judul": "Hari Ini Mungkin Kamu Makan Banyak",
+  "keyword_utama": "makan banyak saat natal bukan kegagalan",
+  "keyword_pendukung": [
+    "rasa bersalah setelah makan banyak",
+    "diet saat libur natal",
+    "pola makan liburan"
+  ],
+  "disclosure_ai": false,
+  "carousel": [
+    {
+      "type": "cover",
+      "headline": "Hari ini mungkin kamu makan banyak",
+      "subline": "Dan itu bukan kegagalan apa pun.",
+      "badge_kategori": "CATATAN JUJUR"
+    },
+    {
+      "type": "text",
+      "eyebrow": "Soal angkanya",
+      "judul": "Satu hari tidak cukup kuat",
+      "body": [
+        "Berat badan bergerak dari rata-rata berminggu-minggu, bukan dari satu meja makan. Satu hari makan jauh di atas kebiasaan tidak membatalkan sebelas bulan.",
+        "Angka yang naik besok pagi di timbangan sebagian besar air dan isi perut, bukan hal yang kamu takutkan."
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "Yang betul-betul berisiko",
+      "judul": "Bukan makannya. Tapi apa yang datang sesudahnya",
+      "body": [
+        "Pola yang melelahkan itu begini: makan banyak, lalu merasa bersalah, lalu melewatkan makan besoknya untuk \"menebus\", lalu kalap lagi karena kosong.",
+        "Putaran itu yang menghabiskan orang — bukan satu hari di meja Natal."
+      ]
+    },
+    {
+      "type": "list",
+      "judul": "Yang kusarankan untuk besok pagi",
+      "items": [
+        {
+          "headline": "Makan sarapan seperti biasa",
+          "body": "Bukan lebih sedikit. Seperti biasa. Ini satu-satunya yang benar-benar perlu."
+        },
+        {
+          "headline": "Jangan menimbang besok",
+          "body": "Angkanya belum berarti apa-apa dalam 24 jam. Tunggu beberapa hari kalau memang mau tahu."
+        },
+        {
+          "headline": "Jalan kaki kalau mau, bukan untuk membayar",
+          "body": "Kalau badanmu ingin bergerak, bergerak. Tapi bukan sebagai denda."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "Makanan di meja itu bagian dari hari rayanya.",
+      "attrib": "Bukan sesuatu yang perlu kamu tebus setelahnya."
+    },
+    {
+      "type": "cta",
+      "headline": "Selamat Natal, dari aku",
+      "subtext": "Makan dengan tenang hari ini. Betulan.",
+      "pill": "Simpan buat dibaca besok pagi",
+      "footer": "Konten edukatif, bukan pengganti saran medis."
+    }
+  ],
+  "story": [
+    {
+      "type": "teaser",
+      "style": "sage",
+      "eyebrow": "Nanti malam di feed",
+      "headline": "Hari ini mungkin kamu makan banyak",
+      "subline": "Dan itu bukan kegagalan apa pun. Nanti kutulis lengkapnya.",
+      "sticker_hint": "STICKER MANUAL: tidak perlu sticker. Posting biasa saja.",
+      "cta": "nanti malam"
+    },
+    {
+      "type": "repost",
+      "style": "krem",
+      "eyebrow": "Sudah tayang",
+      "headline": "Catatan untuk dibaca besok pagi",
+      "subline": "Terutama bagian soal kenapa besok tidak perlu ditebus.",
+      "sticker_hint": "STICKER MANUAL: sticker \"Lihat postingan\" yang mengarah ke feed post",
+      "cta": "ketuk untuk lihat"
+    }
+  ],
+  "caption": "Hari ini mungkin kamu makan banyak. Dan itu bukan kegagalan apa pun.\n\nAkun ini sepanjang tahun menghitung kalori sampai gram, jadi aku merasa perlu menulis ini justru hari ini: berat badan bergerak dari rata-rata berminggu-minggu, bukan dari satu meja makan. Satu hari makan jauh di atas kebiasaan tidak sanggup membatalkan sebelas bulan.\n\nKalau besok pagi timbangannya naik satu-dua kilo, sebagian besar itu air dan isi perut. Bukan hal yang kamu takutkan.\n\nYang betul-betul berisiko bukan makannya, tapi apa yang datang sesudahnya. Polanya biasanya begini: makan banyak, lalu merasa bersalah, lalu melewatkan makan besoknya untuk menebus, lalu kalap lagi karena kosong. Putaran itu yang menghabiskan orang — bukan rendang di meja Natal.\n\nJadi untuk besok pagi, saranku cuma tiga:\n\n1. Makan sarapan seperti biasa. Bukan lebih sedikit — seperti biasa. Ini satu-satunya yang benar-benar perlu.\n2. Jangan menimbang besok. Angkanya belum berarti apa-apa dalam 24 jam.\n3. Kalau badanmu ingin bergerak, bergerak. Tapi jalan kaki itu karena enak, bukan karena denda.\n\nMakanan di meja hari ini bagian dari hari rayanya. Bukan sesuatu yang perlu ditebus.\n\nKalau hubunganmu dengan makanan terasa membebani, itu layak dibicarakan dengan tenaga profesional — bukan tanda gagal.\n\nSelamat Natal. Makan dengan tenang hari ini, betulan.\n\n⚠️ Edukasi, bukan saran medis.",
+  "hashtag_set": "C",
+  "hashtags": "#CatatanJujur #Natal #DietTanpaTersiksa #BodyNeutrality #PolaMakanSehat #LiburanAkhirTahun #MakanTenang #SelamatNatal #SehatTanpaDrama",
+  "alt_text": [
+    "Cover carousel bertuliskan hari ini mungkin kamu makan banyak dan itu bukan kegagalan, dengan badge catatan jujur.",
+    "Slide penjelasan bahwa berat badan bergerak dari rata-rata berminggu-minggu dan satu hari tidak membatalkan sebelas bulan.",
+    "Slide penjelasan bahwa yang berisiko bukan makannya, tapi putaran rasa bersalah lalu melewatkan makan lalu kalap lagi.",
+    "Daftar bernomor tiga saran untuk besok pagi: makan sarapan seperti biasa, jangan menimbang, dan bergerak bukan sebagai denda.",
+    "Slide kutipan besar bahwa makanan di meja adalah bagian dari hari rayanya, bukan sesuatu yang perlu ditebus.",
+    "Slide penutup berisi ucapan Selamat Natal dan ajakan makan dengan tenang."
+  ],
+  "images": [],
+  "jadwal": {
+    "tanggal": "2026-12-25",
+    "jam": "19:00",
+    "tipe": "feed_carousel",
+    "platform": "instagram"
+  }
+}

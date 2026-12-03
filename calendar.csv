@@ -9,9 +9,17 @@ R02-feed,R02,2026-11-19,08:00,instagram,feed_carousel,posted,18156166273528076,h
 T02-feed,T02,2026-09-28,07:00,instagram,feed_carousel,posted,18123336418881817,https://www.instagram.com/p/Ddz5WZ2oFr3/,2026-09-28 07:27,
 R03-feed,R03,2026-11-21,19:00,instagram,feed_carousel,posted,18129419785920424,https://www.instagram.com/p/DgAkwr6iXZh/,2026-11-21 22:40,
 L02-feed,L02,2026-10-03,08:00,instagram,feed_carousel,posted,18229055323323284,https://www.instagram.com/p/DeA2ztjEr2M/,2026-10-03 08:15,
-R04-feed,R04,2026-11-24,08:00,instagram,feed_carousel,approved,,,,Dijadwalkan ulang 17 Nov: caption dipangkas ke bawah 2200 karakter.
+R04-feed,R04,2026-12-04,08:00,instagram,feed_carousel,approved,,,,Dijadwalkan ulang 4 Des: jadwal 24 Nov lewat karena jeda cron GitHub 9j41m melampaui toleransi 6 jam. Caption & render sudah siap.
 M03-feed,M03,2026-10-07,19:00,instagram,feed_carousel,posted,18135583369632894,https://www.instagram.com/p/DeMWQp3jGfX/,2026-10-07 19:22,
 R05-feed,R05,2026-11-26,19:00,instagram,feed_carousel,posted,18120982003796254,https://www.instagram.com/p/DgNXLu1lwRX/,2026-11-26 21:52,
 T03-feed,T03,2026-10-12,07:00,instagram,feed_carousel,posted,18634516309023125,https://www.instagram.com/p/DeYIywplbIn/,2026-10-12 09:15,
 Q01-feed,Q01,2026-10-14,19:00,instagram,feed_carousel,posted,18187772374407638,https://www.instagram.com/p/Deetk0pjQpP/,2026-10-14 22:32,
 R06-feed,R06,2026-11-29,08:00,instagram,feed_carousel,posted,18201830866385059,https://www.instagram.com/p/DgTyAbJmoDl/,2026-11-29 09:41,
+R07-feed,R07,2026-12-08,08:00,instagram,feed_carousel,draft,,,,Resep ayam panggang Natal. Butuh foto AI (3) sebelum tayang.
+M04-feed,M04,2026-12-11,19:00,instagram,feed_carousel,draft,,,,"Mitos makan malam larut. Tanpa foto, teks saja."
+R08-feed,R08,2026-12-15,08:00,instagram,feed_carousel,draft,,,,Resep nastar ringan. Butuh foto AI (3) sebelum tayang.
+T04-feed,T04,2026-12-18,19:00,instagram,feed_carousel,draft,,,,"Tips strategi piring di acara kumpul. Tanpa foto, teks saja."
+R09-feed,R09,2026-12-22,08:00,instagram,feed_carousel,draft,,,,Resep es buah liburan. Butuh foto AI (2) sebelum tayang.
+L03-feed,L03,2026-12-25,19:00,instagram,feed_carousel,draft,,,,"Catatan jujur Natal. Tanpa foto, teks saja."
+Q02-feed,Q02,2026-12-29,08:00,instagram,feed_carousel,draft,,,,"Tanya jawab liburan. Tanpa foto, teks saja."
+M05-feed,M05,2026-12-31,19:00,instagram,feed_carousel,draft,,,,"Mitos detoks awal tahun. Tanpa foto, teks saja."

@@ -49,7 +49,13 @@ IGID = os.environ.get("IG_BUSINESS_ACCOUNT_ID", "")
 
 # Jangan posting konten yang jadwalnya sudah lewat lebih dari sekian jam —
 # lebih baik dilewat daripada tiba-tiba tayang tengah malam karena runner mati.
-GRACE_HOURS = int(os.environ.get("GRACE_HOURS", "6"))
+#
+# Dulu 6 jam. Dilebarkan ke 24 jam pada 4 Des 2026 setelah R04 hilang:
+# cron GitHub di workflow ini tertulis tiap 15 menit, tapi kenyataannya
+# GitHub hanya menjalankannya ~3x sehari. Tanggal 24 Nov 2026 jedanya
+# 9 jam 41 menit (06:55 lalu 16:36 WIB) — lebih panjang dari 6 jam, jadi
+# R04 tidak pernah sekali pun dilihat dan lewat begitu saja.
+GRACE_HOURS = int(os.environ.get("GRACE_HOURS", "24"))
 
 # Batas keras caption Instagram. Lewat satu karakter pun, Graph API menolak
 # dengan 400 "The caption was too long".
@@ -78,14 +84,30 @@ def write_cal(rows: list):
             w.writerow({k: r.get(k, "") for k in FIELDS})
 
 
-def due(row: dict, now: dt.datetime) -> bool:
+def jadwal(row: dict):
+    """Waktu tayang baris ini sebagai datetime WIB, atau None kalau formatnya rusak."""
     try:
-        sched = dt.datetime.strptime(
+        return dt.datetime.strptime(
             f"{row['tanggal_posting']} {row['jam_posting']}", "%Y-%m-%d %H:%M"
         ).replace(tzinfo=TZ)
     except ValueError:
+        return None
+
+
+def due(row: dict, now: dt.datetime) -> bool:
+    sched = jadwal(row)
+    if sched is None:
         return False
     return sched <= now < sched + dt.timedelta(hours=GRACE_HOURS)
+
+
+def lewat_jendela(row: dict, now: dt.datetime) -> bool:
+    """True kalau jendela tayangnya sudah tertutup — baris ini tidak akan pernah
+    dijemput lagi, berapa kali pun runner jalan."""
+    sched = jadwal(row)
+    if sched is None:
+        return False
+    return now >= sched + dt.timedelta(hours=GRACE_HOURS)
 
 
 # --------------------------------------------------------------------------
@@ -406,6 +428,28 @@ def main():
     rows = read_cal()
     now = dt.datetime.now(TZ)
     print(f"Sekarang (WIB): {now:%Y-%m-%d %H:%M}")
+
+    # Baris `approved` yang jendelanya sudah tertutup tidak akan pernah tayang.
+    # Dulu baris begitu dibiarkan tetap `approved` — jadi hilang tanpa jejak:
+    # tidak masuk antrean, tidak muncul sebagai gagal, tidak ada yang tahu.
+    # Sekarang ditandai `failed` supaya kelihatan di pemeriksaan mingguan.
+    if not a.kode and not a.force:
+        hangus = []
+        for r in rows:
+            if r.get("status") == "approved" and lewat_jendela(r, now):
+                r["status"] = "failed"
+                r["catatan"] = (
+                    f"Lewat jadwal. Jendela {r['tanggal_posting']} {r['jam_posting']} "
+                    f"+{GRACE_HOURS} jam sudah tertutup tanpa ada runner yang "
+                    f"menjemputnya. Untuk menayangkan: beri tanggal baru dan "
+                    f"kembalikan status ke approved."
+                )
+                hangus.append(r["kode"])
+                print(f"! {r['kode']} LEWAT JADWAL ({r['tanggal_posting']} "
+                      f"{r['jam_posting']}) — ditandai failed.")
+        if hangus and not a.dry_run:
+            write_cal(rows)
+            print(f"calendar.csv diperbarui: {len(hangus)} baris ditandai failed.")
 
     antre = []
     for r in rows:
