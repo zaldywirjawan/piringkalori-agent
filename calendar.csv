@@ -9,7 +9,7 @@ R02-feed,R02,2026-11-19,08:00,instagram,feed_carousel,posted,18156166273528076,h
 T02-feed,T02,2026-09-28,07:00,instagram,feed_carousel,posted,18123336418881817,https://www.instagram.com/p/Ddz5WZ2oFr3/,2026-09-28 07:27,
 R03-feed,R03,2026-11-21,19:00,instagram,feed_carousel,posted,18129419785920424,https://www.instagram.com/p/DgAkwr6iXZh/,2026-11-21 22:40,
 L02-feed,L02,2026-10-03,08:00,instagram,feed_carousel,posted,18229055323323284,https://www.instagram.com/p/DeA2ztjEr2M/,2026-10-03 08:15,
-R04-feed,R04,2026-12-04,08:00,instagram,feed_carousel,approved,,,,Dijadwalkan ulang 4 Des: jadwal 24 Nov lewat karena jeda cron GitHub 9j41m melampaui toleransi 6 jam. Caption & render sudah siap.
+R04-feed,R04,2026-12-04,08:00,instagram,feed_carousel,failed,,,,Lewat jadwal. Jendela 2026-12-04 08:00 +6 jam sudah tertutup tanpa ada runner yang menjemputnya. Untuk menayangkan: beri tanggal baru dan kembalikan status ke approved.
 M03-feed,M03,2026-10-07,19:00,instagram,feed_carousel,posted,18135583369632894,https://www.instagram.com/p/DeMWQp3jGfX/,2026-10-07 19:22,
 R05-feed,R05,2026-11-26,19:00,instagram,feed_carousel,posted,18120982003796254,https://www.instagram.com/p/DgNXLu1lwRX/,2026-11-26 21:52,
 T03-feed,T03,2026-10-12,07:00,instagram,feed_carousel,posted,18634516309023125,https://www.instagram.com/p/DeYIywplbIn/,2026-10-12 09:15,
